@@ -9,7 +9,7 @@ breadcrumb_title: >-
 url: "/publications/"
 slug: "publications"
 date: 2026-04-02T21:01:53+02:00
-lastmod: 2026-12-17T00:41:18+01:00
+lastmod: 2026-12-17T00:42:42+01:00
 meta:
   hugo:
     permalink: "/publications/"
@@ -18,7 +18,7 @@ meta:
     slug: "publications"
   dates:
     created_at: 2026-04-02T21:01:53+02:00
-    updated_at: 2026-12-17T00:41:18+01:00
+    updated_at: 2026-12-17T00:42:42+01:00
     published_at: 2026-04-02T21:01:53+02:00
 search:
   id: "82429ee1-2a39-4d61-9861-d1da149906dd"
@@ -30,7 +30,7 @@ search:
     Publications
 
   body: >-
-    <p>Foire aux questions sur l'adaptation </p>
+    <p>Newsletter </p>  <p> Presse </p>  <p> Foire aux questions sur l'adaptation </p>
 
 breadcrumbs:
   - title: >-
@@ -90,6 +90,86 @@ contents:
   - kind: block
     template: pages
     title: >-
+      Newsletter
+    slug: >-
+      newsletter
+    ranks:
+      base: 2
+      self: 2
+      children: 3
+    top:
+      active: true
+      title: 
+        value: >-
+          Newsletter
+        heading: 2
+
+    data:
+      options:
+        image: true
+        subtitle: true
+        categories: false
+        main_summary: true
+        summary: true
+
+      layout: list
+      pages:
+        - permalink: "/publications/newsletter/"
+          path: "/pages/publications/newsletter"
+          slug: "newsletter"
+          file: "content/fr/pages/publications/newsletter/_index.html"
+          name: >-
+            Newsletter
+
+      quantity: 1
+
+
+  - kind: block
+    template: pages
+    title: >-
+      Presse
+    slug: >-
+      presse
+    ranks:
+      base: 2
+      self: 2
+      children: 3
+    top:
+      active: true
+      title: 
+        value: >-
+          Presse
+        heading: 2
+        link: "/publications/espace-presse/"
+
+    data:
+      page:
+        permalink: "/publications/espace-presse/"
+        path: "/pages/publications/espace-presse"
+        slug: "espace-presse"
+        file: "content/fr/pages/publications/espace-presse/_index.html"
+      options:
+        image: true
+        subtitle: true
+        categories: false
+        main_summary: true
+        summary: true
+
+      layout: grid
+      pages:
+        - permalink: "/publications/espace-presse/communique-de-presse-apres-un-ete-de-tous-les-records-pres-de-70-des-francais-craignent-que-certaine/"
+          path: "/pages/publications/espace-presse/communique-de-presse-apres-un-ete-de-tous-les-records-pres-de-70-des-francais-craignent-que-certaine"
+          slug: "communique-de-presse-apres-un-ete-de-tous-les-records-pres-de-70-des-francais-craignent-que-certaine"
+          file: "content/fr/pages/publications/espace-presse/communique-de-presse-apres-un-ete-de-tous-les-records-pres-de-70-des-francais-craignent-que-certaine/_index.html"
+          name: >-
+            Communiqué de Presse (Mai 2026) : Après un été de tous les records, près de 70% des Français craignent que certaines villes ou régions deviennent inhabitables.
+
+      quantity: 1
+
+
+  - kind: block
+    template: pages
+    title: >-
       Foire aux questions sur l'adaptation
     slug: >-
       foire-aux-questions-sur-l-adaptation
@@ -122,29 +202,6 @@ contents:
             Tout comprendre à l'adaptation au changement climatique
 
       quantity: 1
-
-
-  - kind: block
-    template: pages
-
-
-    ranks:
-      base: 2
-    top:
-      active: false
-
-    data:
-      options:
-        image: true
-        subtitle: true
-        categories: false
-        main_summary: true
-        summary: true
-
-      layout: grid
-      pages:
-
-      quantity: 0
 
 
 
