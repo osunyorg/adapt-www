@@ -21,11 +21,11 @@ items:
   file: content/fr/pages/plan-du-site/_index.html
 - title: Espace presse
   slug: espace-presse
-  target: "/espace-presse/"
+  target: "/publications/espace-presse/"
   kind: page
   new_tab: false
   children: []
   descendants_targets: []
-  path: "/pages/espace-presse"
-  file: content/fr/pages/espace-presse/_index.html
+  path: "/pages/publications/espace-presse"
+  file: content/fr/pages/publications/espace-presse/_index.html
 

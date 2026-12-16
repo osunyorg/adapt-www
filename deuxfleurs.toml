@@ -19,12 +19,20 @@ from = "/lassociation/notre-equipe/index.html"
 to = "/equipe/"
 
 [[redirects]]
+from = "/espace-presse/index.html"
+to = "/publications/espace-presse/"
+
+[[redirects]]
 from = "/lassociation/notre-manifeste/index.html"
 to = "/manifeste/"
 
 [[redirects]]
 from = "/newsletter/index.html"
 to = "/publications/newsletter/"
+
+[[redirects]]
+from = "/communique-de-presse-apres-un-ete-de-tous-les-records-pres-de-70-des-francais-craignent-que-certaine/index.html"
+to = "/publications/espace-presse/communique-de-presse-apres-un-ete-de-tous-les-records-pres-de-70-des-francais-craignent-que-certaine/"
 
 [[redirects]]
 from = "/tout-comprendre-a-ladaptation-au-changement-climatique/index.html"
