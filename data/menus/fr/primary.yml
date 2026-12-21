@@ -30,13 +30,13 @@ items:
   file: content/fr/posts/_index.html
 - title: Newsletter
   slug: newsletter
-  target: "/publications/newsletter/"
+  target: "/newsletter/"
   kind: page
   new_tab: false
   children: []
   descendants_targets: []
-  path: "/pages/publications/newsletter"
-  file: content/fr/pages/publications/newsletter/_index.html
+  path: "/pages/newsletter"
+  file: content/fr/pages/newsletter/_index.html
 - title: Nous soutenir
   slug: nous-soutenir
   target: "/nous-soutenir/"

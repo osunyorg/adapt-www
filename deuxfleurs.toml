@@ -15,28 +15,32 @@ for = ["**/*.png", "**/*.jpg", "**/*.jpeg", "**/*.gif", "**/*.webp"]
 Cache-Control = "max-age=31536000, no-transform, public"
 
 [[redirects]]
+from = "/publications/newsletter/index.html"
+to = "/newsletter/"
+
+[[redirects]]
 from = "/lassociation/notre-equipe/index.html"
 to = "/equipe/"
 
 [[redirects]]
-from = "/espace-presse/index.html"
-to = "/publications/espace-presse/"
+from = "/publications/tout-comprendre-a-ladaptation-au-changement-climatique/index.html"
+to = "/tout-comprendre-a-ladaptation-au-changement-climatique/"
+
+[[redirects]]
+from = "/publications/2026-05-16-ete-2026-de-lurgence-climatique-a-lurgence-politique/index.html"
+to = "/publications/2026-09-16-ete-2026-de-lurgence-climatique-a-lurgence-politique/"
 
 [[redirects]]
 from = "/lassociation/notre-manifeste/index.html"
 to = "/manifeste/"
 
 [[redirects]]
-from = "/newsletter/index.html"
-to = "/publications/newsletter/"
+from = "/publications/espace-presse/index.html"
+to = "/espace-presse/"
 
 [[redirects]]
 from = "/communique-de-presse-apres-un-ete-de-tous-les-records-pres-de-70-des-francais-craignent-que-certaine/index.html"
 to = "/publications/espace-presse/communique-de-presse-apres-un-ete-de-tous-les-records-pres-de-70-des-francais-craignent-que-certaine/"
-
-[[redirects]]
-from = "/tout-comprendre-a-ladaptation-au-changement-climatique/index.html"
-to = "/publications/tout-comprendre-a-ladaptation-au-changement-climatique/"
 
 [[redirects]]
 from = "/actualites/2026-05-07-ma-commune-a-50c/index.html"

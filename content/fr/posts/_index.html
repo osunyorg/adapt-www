@@ -47,8 +47,8 @@ design:
 
 
 
-position: 1
-weight: 1
+position: 4
+weight: 4
 
 translationKey: communication-website-page-9c205cef-7c0d-492c-9dfe-74235e87eda8
 
@@ -59,28 +59,31 @@ image:
     <p>Photo by <a href="https://www.pexels.com/@mercedes-matzm-21020">Mercedes Matzm</a> on <a href="https://www.pexels.com">Pexels</a></p>
 
 
-children:
-  - "pages/publications/newsletter/_index.html"
-  - "pages/publications/espace-presse/_index.html"
-  - "pages/publications/tout-comprendre-a-ladaptation-au-changement-climatique/_index.html"
-child_pages:
-  - permalink: "/publications/newsletter/"
-    path: "/pages/publications/newsletter"
-    slug: "newsletter"
-    file: "content/fr/pages/publications/newsletter/_index.html"
-  - permalink: "/publications/espace-presse/"
-    path: "/pages/publications/espace-presse"
-    slug: "espace-presse"
-    file: "content/fr/pages/publications/espace-presse/_index.html"
-  - permalink: "/publications/tout-comprendre-a-ladaptation-au-changement-climatique/"
-    path: "/pages/publications/tout-comprendre-a-ladaptation-au-changement-climatique"
-    slug: "tout-comprendre-a-ladaptation-au-changement-climatique"
-    file: "content/fr/pages/publications/tout-comprendre-a-ladaptation-au-changement-climatique/_index.html"
 
 
 header_cta:
 
 section_taxonomies:
+  - name: >-
+      Catégories
+    slug: ""
+    path: ""
+    categories:
+      - permalink: "/publications/rapport/"
+        path: "/posts_categories/rapport"
+        slug: "rapport"
+        file: "content/fr/posts_categories/rapport/_index.html"
+        name: >-
+          Rapport
+        count: 1
+      - permalink: ""
+        path: "/posts_categories/communique-de-presse"
+        slug: "communique-de-presse"
+        file: "content/fr/posts_categories/communique-de-presse/_index.html"
+        name: >-
+          Communiqué de presse
+        count: 1
+
 
 contents_reading_time:
   seconds: 2
@@ -114,10 +117,10 @@ contents:
 
       layout: list
       pages:
-        - permalink: "/publications/newsletter/"
-          path: "/pages/publications/newsletter"
+        - permalink: "/newsletter/"
+          path: "/pages/newsletter"
           slug: "newsletter"
-          file: "content/fr/pages/publications/newsletter/_index.html"
+          file: "content/fr/pages/newsletter/_index.html"
           name: >-
             Newsletter
 
@@ -133,21 +136,14 @@ contents:
     ranks:
       base: 2
       self: 2
-      children: 3
     top:
       active: true
       title: 
         value: >-
           Presse
         heading: 2
-        link: "/publications/espace-presse/"
 
     data:
-      page:
-        permalink: "/publications/espace-presse/"
-        path: "/pages/publications/espace-presse"
-        slug: "espace-presse"
-        file: "content/fr/pages/publications/espace-presse/_index.html"
       options:
         image: true
         subtitle: true
@@ -157,14 +153,8 @@ contents:
 
       layout: grid
       pages:
-        - permalink: "/publications/espace-presse/communique-de-presse-apres-un-ete-de-tous-les-records-pres-de-70-des-francais-craignent-que-certaine/"
-          path: "/pages/publications/espace-presse/communique-de-presse-apres-un-ete-de-tous-les-records-pres-de-70-des-francais-craignent-que-certaine"
-          slug: "communique-de-presse-apres-un-ete-de-tous-les-records-pres-de-70-des-francais-craignent-que-certaine"
-          file: "content/fr/pages/publications/espace-presse/communique-de-presse-apres-un-ete-de-tous-les-records-pres-de-70-des-francais-craignent-que-certaine/_index.html"
-          name: >-
-            Communiqué de Presse (Mai 2026) : Après un été de tous les records, près de 70% des Français craignent que certaines villes ou régions deviennent inhabitables.
 
-      quantity: 1
+      quantity: 0
 
 
   - kind: block
@@ -194,10 +184,10 @@ contents:
 
       layout: grid
       pages:
-        - permalink: "/publications/tout-comprendre-a-ladaptation-au-changement-climatique/"
-          path: "/pages/publications/tout-comprendre-a-ladaptation-au-changement-climatique"
+        - permalink: "/tout-comprendre-a-ladaptation-au-changement-climatique/"
+          path: "/pages/tout-comprendre-a-ladaptation-au-changement-climatique"
           slug: "tout-comprendre-a-ladaptation-au-changement-climatique"
-          file: "content/fr/pages/publications/tout-comprendre-a-ladaptation-au-changement-climatique/_index.html"
+          file: "content/fr/pages/tout-comprendre-a-ladaptation-au-changement-climatique/_index.html"
           name: >-
             Tout comprendre à l'adaptation au changement climatique
 
